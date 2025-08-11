@@ -2,6 +2,10 @@
 
 A comprehensive full-stack task management application built with React, TypeScript, and SQLite. Features time tracking, analytics, user authentication, and a modern dark/light theme interface.
 
+## 🌐 Live Demo
+
+**🚀 [Try the Application Live](https://task-manager-client1.vercel.app/)**
+
 ## 🚀 Features
 
 ### Core Functionality
@@ -194,7 +198,7 @@ The SQLite database (`taskmanager.db`) is automatically created when the server 
 - Input validation and sanitization
 - CORS configuration for API security
 
-## 📈 Analytics Features
+## � Analytics Features
 
 ### Charts Available
 - **Productivity Chart**: Daily task completion trends
@@ -206,6 +210,14 @@ The SQLite database (`taskmanager.db`) is automatically created when the server 
 - Tasks completed
 - Time tracked per task/project
 - Daily productivity trends
+
+## 🌍 Deployment
+
+The application is deployed and available at:
+
+- **Frontend (Vercel)**: [https://task-manager-client1.vercel.app/](https://task-manager-client1.vercel.app/)
+- **Backend (Render)**: [https://task-manager-client1.onrender.com](https://task-manager-client1.onrender.com)
+- **API Endpoints**: [https://task-manager-client1.onrender.com/api](https://task-manager-client1.onrender.com/api)
 
 ## 🚧 Future Enhancements
 
