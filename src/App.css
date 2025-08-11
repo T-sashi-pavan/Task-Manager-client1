@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.command-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.command-card {
+  background: white;
+  border: 2px solid #000;
+  box-shadow: 4px 4px 0px #000;
+  transition: all 0.1s ease;
+}
+
+.dark .command-card {
+  background: #1f2937;
+  border-color: #374151;
+  box-shadow: 4px 4px 0px #374151;
+}
+
+.command-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px #000;
+}
+
+.dark .command-card:hover {
+  box-shadow: 6px 6px 0px #374151;
+}
+
+.command-button {
+  background: #FF6B35;
+  color: white;
+  border: 2px solid #000;
+  box-shadow: 2px 2px 0px #000;
+  transition: all 0.1s ease;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.command-button:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0px #000;
+}
+
+.command-button:active {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0px #000;
+}
+
+.dark .command-button {
+  border-color: #374151;
+  box-shadow: 2px 2px 0px #374151;
+}
+
+.dark .command-button:hover {
+  box-shadow: 3px 3px 0px #374151;
+}
+
+.dark .command-button:active {
+  box-shadow: 1px 1px 0px #374151;
+}
+
+.command-input {
+  border: 2px solid #000;
+  background: white;
+  transition: all 0.1s ease;
+}
+
+.command-input:focus {
+  outline: none;
+  border-color: #FF6B35;
+  box-shadow: 0 0 0 2px rgba(255, 107, 53, 0.2);
+}
+
+.dark .command-input {
+  background: #374151;
+  border-color: #4B5563;
+  color: white;
+}
+
+.dark .command-input:focus {
+  border-color: #FF6B35;
+}
+
+.timer-display {
+  font-family: 'Courier New', monospace;
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+}
+
+.sidebar-transition {
+  transition: transform 0.2s ease-in-out;
+}
+
+@media (max-width: 768px) {
+  .command-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .timer-display {
+    font-size: 2rem;
+  }
+}
